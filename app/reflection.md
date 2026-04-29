@@ -1,0 +1,2 @@
+# Project Reflection
+The Garbage In, Garbage Out (GIGO) principle was highly evident during testing. Initially, the bot gave generic "AI-like" answers. By refining the system prompts to include specific life philosophies (like Anshuman's focus on scale), the bot's tone shifted dramatically. Implementing the "Chain of Thought" helped the model avoid superficial answers and instead provide structured advice suitable for a Scaler student.
